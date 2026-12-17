@@ -1,4 +1,4 @@
-﻿<!doctype html><html lang=ko><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>우리 반 AI 사용 안내</title>
+﻿<!doctype html><html lang=ko><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>광남중 가이드북 | 우리 반 AI 사용 안내</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#193c36;background:#fafbf8;font:16px/1.6 "Pretendard","Malgun Gothic",sans-serif;word-break:keep-all;letter-spacing:-.035em}main,header{width:min(960px,92%);margin:auto}header,nav,summary,.row,a,button{display:flex;align-items:center;gap:10px}header,.row{justify-content:space-between}header{height:78px;font-weight:bold;font-size:19px}a,button{color:inherit;text-decoration:none;font:inherit;letter-spacing:inherit;cursor:pointer;border:none;background:none;padding:0}header a,.copy{font-size:14px;background:white;border:1px solid #ccd8d2;border-radius:10px;padding:8px 13px}svg{width:20px;height:20px;flex:none}strong{display:flex;align-items:center;gap:10px}strong svg{background:#156453;color:white;width:36px;height:36px;padding:7px;border-radius:11px}
 section{position:relative;background:#e2f2e8;border-radius:24px;padding:34px 42px;overflow:hidden}h1{font-size:38px;letter-spacing:-.06em;margin:4px 0}section b{font-size:14px;color:#21705b}section p{margin:0;color:#43635b}#art{position:absolute;width:30%;height:auto;right:3%;top:7%}label{display:flex;align-items:center;gap:12px;background:white;padding:15px 20px;border-radius:14px;box-shadow:0 3px 10px #143e3010;width:67%;margin-top:24px;position:relative}input{border:none;font:inherit;width:100%;outline:none;min-width:0}label:focus-within{outline:2px solid teal}nav{margin:26px 0;flex-wrap:wrap;gap:8px}nav button{border:1px solid #dbe3dd;padding:8px 17px;border-radius:50px;background:white;font-size:15px}button:hover,a:hover{color:#087969;background:#eef7ef}nav .on,.on:hover{background:#185e50;color:white}h2{font-size:21px;margin:0 0 14px}em{font-style:normal;color:#20846b;margin-left:6px}details{background:white;border:1px solid #dee6e0;border-radius:15px;margin-bottom:11px}summary{list-style:none;cursor:pointer;padding:19px 24px;font-weight:700;font-size:17px;gap:16px}summary::-webkit-details-marker{display:none}summary span{flex:1}i{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--bg);color:var(--ink)}small{color:#517269;font-size:14px;font-weight:500}details[open] summary>svg{transform:rotate(180deg)}article{padding:0 28px 24px}aside{background:#f5f8f5;padding:17px 20px;margin-bottom:12px;border-radius:12px}aside p{margin:9px 0 0;color:#364d46}footer{padding:24px 0 60px;color:#577068;font-size:14px}.refs{display:flex;gap:10px;flex-wrap:wrap;font-size:14px}.refs a{color:#126854;text-decoration:underline}#empty{padding:30px;text-align:center}#empty button{margin:12px auto;color:teal}
@@ -19,6 +19,10 @@ body[data-who="1"] aside+aside,body[data-who="2"] aside:first-child{display:none
 @media(max-width:850px){section p{max-width:68%}section b{font-size:12px}summary{padding:3px 0}nav button{min-height:40px}#art{top:45%}}
 @media(max-width:520px){header{font-size:15px}strong{gap:6px}strong img{width:34px}section p{max-width:100%;width:100%}#art{width:17%;top:29%;right:3%}section b{font-size:11px}h1{font-size:23px}h2{font-size:18px}nav{gap:6px;margin-bottom:20px}nav button{padding:6px 9px}label{margin-top:16px}small{font-size:13px}}
 @media(max-width:380px){#art{display:none}}
+footer{border-top:1px solid #d6e0ef;margin-top:32px;line-height:1.8}
+footer b{color:#163f99;font-size:16px}
+footer mark{display:inline-block;background:#214fbe;color:white;padding:4px 12px;border-radius:8px;font-weight:700;margin-bottom:10px}
+footer p{margin:0 0 4px}
 </style>
 <header><strong id=brand></strong><a target=_blank id=pdf>원문 PDF ↗</a></header>
 <main><section><svg id=art viewBox="0 0 300 235" fill="none" stroke="#164f43" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
@@ -31,14 +35,14 @@ body[data-who="1"] aside+aside,body[data-who="2"] aside:first-child{display:none
 <b>중학교 교사용 · 서울특별시교육청 가이드라인 v1.0</b><h1>우리 반 AI 사용 안내</h1><p>질문을 펼쳐 학생·학부모 안내 문구를 복사하고 원문을 확인하세요.</p>
 <label id=search><input type=search id=q aria-label="안내 검색" placeholder="수행평가, 친구 사진, 78쪽 검색"></label></section>
 <nav aria-label="주제"></nav><div class="row bar"><h2 aria-live=polite>상황별 질문 <em></em></h2><select aria-label="안내 대상" onchange="document.body.dataset.who=this.value"><option value="0">학생·학부모 모두</option><option value="1">학생용만 보기</option><option value="2">학부모용만 보기</option></select></div><div id=list></div>
-<footer>서울특별시교육청 『AI·에듀테크 공교육 도입 및 활용 가이드라인』 v1.0 중학교 편을 바탕으로 재구성한 안내 예시입니다. 과제별 허용 범위는 담당 교사의 안내를, 이용 연령과 동의 조건은 해당 서비스의 최신 약관을 확인하세요.</footer></main>
+<footer><mark>이 사이트는 AI로 제작되었습니다</mark><p><b>서울특별시교육청</b> 『AI·에듀테크 공교육 도입 및 활용 가이드라인』 v1.0 중학교 편을 바탕으로 재구성한 안내 예시입니다.</p><p>과제별 AI 사용 허용 범위는 담당 교사의 안내를 따르세요.<br>이용 연령과 동의 조건은 해당 서비스의 최신 약관을 확인하세요.</p></footer></main>
 <script>
 const pdfURL='guideline.pdf'
 document.getElementById('pdf').href=pdfURL
 
 const paths=['M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20','M9 21H4V3H20V21H9M8 8H16M8 13H14','M12 2L21 6V12Q20 19 12 22Q4 19 3 12V6ZM8 12L11 15L16 9','M17 10A7 7 0 1 1 3 10A7 7 0 1 1 17 10M15 15L22 22','M3 11L12 3L21 11V21H3ZM9 21V14H15V21','M5 9L12 16L19 9','M8 8H21V21H8ZM4 16H2V2H16V4']
 function icon(n){return '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[n]+'"/></svg>'}
-brand.innerHTML='<img src="교표.webp" width="44" alt="">우리 학교 가이드북';search.insertAdjacentHTML('afterbegin',icon(3))
+brand.innerHTML='<img src="교표.webp" width="44" alt="">광남중 가이드북';search.insertAdjacentHTML('afterbegin',icon(3))
 const cats=['전체','과제·평가','안전·개인정보','학습·검증','가정생활'],colors=['','#e5f4ea,#21745a','#eeeaff,#7054ae','#e6f1fd,#376da3','#fff1d7,#a7681e']
 const data=[
 [1,'수행평가에 AI를 사용해도 되나요?','68 74 78','평가 전에 담당 선생님이 허용한 단계를 확인하세요. 예를 들어 아이디어 찾기만 허용됐다면 글은 직접 써야 해요. AI를 쓴 부분을 밝히고 제출한 내용을 스스로 설명할 수 있어야 해요.','수행평가마다 AI 사용 기준이 다릅니다. 자녀와 평가 안내문을 함께 읽고, 허용된 단계와 직접 해야 하는 일을 구분해 주세요. 기준이 모호하면 사용 전에 담당 선생님께 확인해 주세요.','시험 허용 범위 금지'],
